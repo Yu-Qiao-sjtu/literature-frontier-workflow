@@ -1,0 +1,22 @@
+{
+  "purpose": "Template only. Use a fresh reviewed profile for the current corpus; do not treat empty fields as scientific adjudication.",
+  "decision_schema_example": {
+    "UT": "Exact record identifier from the supplied corpus",
+    "decision": "include or exclude, only after reading",
+    "reason_code": "A project-specific reason code explained in the current protocol",
+    "reason_detail": "Concrete why-this-record text, not a generic score",
+    "evidence": "Supporting title, abstract, full-text or supplied-source excerpt",
+    "confidence": "high, medium or low",
+    "needs_full_text": "yes or no",
+    "verification_source": "Actual verified source if available; otherwise empty",
+    "changed_after_verification": "yes or no",
+    "review_stage": "semantic_review or strict_review, according to the actual review completed"
+  },
+  "keyword_profile": {
+    "aliases": {},
+    "exclude_terms": [],
+    "display_case": {},
+    "concept_rules": [],
+    "composite_rules": []
+  }
+}
